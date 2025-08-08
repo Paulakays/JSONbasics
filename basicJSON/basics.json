@@ -1,0 +1,20 @@
+{
+  "friends": [
+    {
+      "name": "Evance",
+      "age": 33,
+      "city": "Nairobi",
+      "hobbies": "Reading, Traveling, Cooking",
+      "isAGoodFriend": true
+    },
+    {
+      "name": "Wendy",
+      "age": 28,
+      "city": "Mombasa",
+      "hobbies": "Swimming, Dancing, Painting",
+      "isAGoodFriend": true
+    }
+  ]
+}
+
+

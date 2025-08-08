@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let friends = {
+        friends: [
+          {
+            name: "Evance",
+            age: 33,
+            city: "Nairobi",
+            hobbies: "Reading, Traveling, Cooking",
+            isAGoodFriend: true,
+          },
+          {
+            name: "Wendy",
+            age: 28,
+            city: "Mombasa",
+            hobbies: "Swimming, Dancing, Painting",
+            isAGoodFriend: true,
+          },
+        ],
+      };
+      console.log(friends.friends[0].name); // Output: Evance
+      //Convert the object to a JSON string and log it
+      console.log(JSON.stringify(friends));
+
+      var JSONparsed =
+        '{Games:["GTA",RoadRash","Call of Duty"]}' +
+        '{Movies:["Into the badlands","Stranger Things"]}' +
+        '{Books:["The Alchemist","The Power of Now"]}';
+      console.log(JSON.parse(JSONparsed));
+    </script>
+  </body>
+</html>
