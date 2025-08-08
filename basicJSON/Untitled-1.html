@@ -6,6 +6,7 @@
     <title>Document</title>
   </head>
   <body>
+    <h1></h1>
     <script>
       let friends = {
         friends: [
@@ -29,11 +30,13 @@
       //Convert the object to a JSON string and log it
       console.log(JSON.stringify(friends));
 
-      var JSONparsed =
-        '{Games:["GTA",RoadRash","Call of Duty"]}' +
-        '{Movies:["Into the badlands","Stranger Things"]}' +
-        '{Books:["The Alchemist","The Power of Now"]}';
-      console.log(JSON.parse(JSONparsed));
+      var JSONString =
+        '{"Games":["GTA","RoadRash","Call of Duty"],"Movies":["Into the badlands","Stranger Things"],"Books":["The Alchemist","The Power of Now"]}';
+        //Passes the JSON string to a variable and parse it to a JavaScript object
+      var parsedJSON = JSON.parse(JSONString);
+      console.log(parsedJSON);
+      //Access the first game from the parsed JSON object and display it in the h1 element
+      document.querySelector("h1").innerHTML = parsedJSON.Games[0];
     </script>
   </body>
 </html>
